@@ -1,0 +1,36 @@
+# Dependencies
+frontend/node_modules/
+
+# Build artifacts
+backend/*.egg-info/
+backend/build/
+backend/dist/
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Environment files (contain API keys)
+.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+
+# Build output
+frontend/dist/
+*.tsbuildinfo
+
+# Sensitive documents
+*.doc
+*.docx
+exam_content.txt
+AGENTS.md
+docs/
